@@ -127,7 +127,7 @@
 * delete exercise
 * add user interface in app for doing so
 
-##### Finer Publishing Granularity (#18)
+**Finer Publishing Granularity [#18](../issues/18)**
 * distinguish not only between private and public
 * one can choose from
   * share with everybody ("public")
