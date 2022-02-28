@@ -1,4 +1,4 @@
-* [Documents](./Installation)
+* Documents
   * [Domain Model](./Domain-Model)
   * [Feature Specification](./Feature-Specification)
   * [Frontend Technology Evaluation](./Frontend-Technology-Evaluation)
