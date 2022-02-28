@@ -1,5 +1,5 @@
 ## High Priority
-###### API for Logging Workout From Scratch (#57)
+**API for Logging Workout From Scratch [#57](../issues/57)**
 * log exercises that have been done as part of a workout
 * create workouts from scratch
   * workout logs that adhere to the domain model (weight, bands, reps, RPE, optional comment)
