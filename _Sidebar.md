@@ -8,3 +8,4 @@
   * [Dart Codestyle](./Dart-Codestyle)
   * [Development Workflow](./Development-Workflow)
   * [System Architecture](./System-Architecture)
+* [Snippets](./Snippets)
