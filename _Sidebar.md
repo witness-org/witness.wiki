@@ -1,4 +1,4 @@
-* [Home](./Home)
+* [Home](./)
 * Documents
   * [Domain Model](./Domain-Model)
   * [Feature Specification](./Feature-Specification)
