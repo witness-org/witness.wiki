@@ -23,7 +23,7 @@ Note: The optional `--delete-conflicting-outputs` flag makes that files that hav
 Sometimes, one may want to create an ID token (JWT) for HTTP Bearer authentication without starting up the client and letting it display the current one (e.g. for pure backend development and authentication via Swagger UI). The request below can be saved as JSON file, imported into Postman as collection and used to generate such tokens via Firebase's Web API.
 
 <details>
-<summary>`witness_getToken.postman_collection.json`</summary>
+<summary>witness_getToken.postman_collection.json</summary>
 
 ```json
 {
