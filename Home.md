@@ -28,9 +28,3 @@ In this section, one can find general information and documented agreements abou
 
 - Documents  
 "Formal" documents that describe a specific topic, issue or decision process, respectively, can be found in this section.
-
-- Meetings  
-The Meetings sections contains meeting protocols of external meetings, i.e. meetings with the lecture team.
-
-- Status Reports  
-At an interval of four weeks, we write short status reports which are put in this section. The reports describe what we accomplished during the respective time period, the problems we encountered and what we plan to achieve next.
