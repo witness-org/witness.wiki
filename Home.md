@@ -12,3 +12,6 @@ In this section, one can find general information and documented agreements abou
 
 - Documents  
 "Formal" documents that describe a specific topic, issue or decision process, respectively, can be found in this section.
+
+- Snippets
+Useful code snippets.
