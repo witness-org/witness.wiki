@@ -5,22 +5,6 @@ Our project aims to implement an application that can be used by weightlifters t
 ### Goal
 The end goal of our project is to be able to present a stable application that can be used easily on a daily basis by anyone interested in weightlifting as regular exercise.
 
-The main focus of the project from the perspective of a university course, i.e. the "learning perspective", lies on gaining expertise on Flutter. Since we both do not have any prior experience with Flutter (as opposed to Java and Spring Boot), we acknowledge that a lot of research will be necessary in order to build a product that conforms to our expectations and qualitative standards.
-
-With regard to the functional requirements of a satisfactory end product, we aim to implement at least the following features from the [feature specification](https://reset.inso.tuwien.ac.at/repo/praktika/fitnessapp/-/wikis/Documents/Feature-Specification):
-
-* User Management (#35)
-* Create New Exercise (#9)
-* Edit Exercise (#10)
-* Delete Exercise (#52)
-* Exercise History (#25)
-* Statistics per Exercise (#24)
-* API for Logging Workout From Scratch (#57)
-* Log Workout From Scratch (#58)
-* Copy Previously Logged Workout (#40)
-
-The remaining features are not in the scope of this university course and will be implemented later on. 
-
 ## Wiki Structure
 The Wiki consists of the following sections:
 - General  
