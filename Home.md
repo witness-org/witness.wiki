@@ -1,6 +1,6 @@
 ## Project
 ### Description
-Our project aims to implement an application that can be used by weightlifters to mainly log their workouts, monitor their progress and create training programs (a more detailed description of what we want to achieve is given in the [feature specification](https://reset.inso.tuwien.ac.at/repo/praktika/fitnessapp/-/wikis/Documents/Feature-Specification) document). It consists of a server that is realized as a Spring Boot application and a Flutter client which yields a user interface that sends requests to the server.
+Our project aims to implement an application that can be used by weightlifters to mainly log their workouts, monitor their progress and create training programs (a more detailed description of what we want to achieve is given in the [feature specification](https://github.com/witness-org/witness/wiki/Feature-Specification) document). It consists of a server that is realized as a Spring Boot application and a Flutter client which yields a user interface that sends requests to the server.
 
 ### Goal
 The end goal of our project is to be able to present a stable application that can be used easily on a daily basis by anyone interested in weightlifting as regular exercise.
